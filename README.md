@@ -53,8 +53,8 @@
       <sub><b>模块首页</b></sub>
     </td>
     <td align="center" width="33.3%">
-      <img src="assets/apps-page.jpg" alt="作用域与应用管理" width="240" /><br/>
-      <sub><b>作用域与应用管理</b></sub>
+      <img src="assets/apps-page.jpg" alt="应用管理" width="240" /><br/>
+      <sub><b>应用管理</b></sub>
     </td>
     <td align="center" width="33.3%">
       <img src="assets/rules-page.jpg" alt="目标应用与规则管理" width="240" /><br/>
